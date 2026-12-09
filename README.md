@@ -12,4 +12,8 @@
 
 <img width="300" alt="nanarit inthong" src="https://github.com/user-attachments/assets/0c2a902c-4516-41cc-bd3d-e7c943dad829" />
 
+<img width="300" alt="CVExxx" src="https://github.com/user-attachments/assets/678ceb03-78e2-4c10-bfa7-685540bed08e" />
 
+<img width="300" alt="CVExxx" src="https://github.com/user-attachments/assets/7077adc8-8f73-49b2-9393-ddf9a698660b" />
+
+<img width="300" alt="CVExxx" src="https://github.com/user-attachments/assets/058b7381-3d21-45dd-b20e-56ba403e5077" />
