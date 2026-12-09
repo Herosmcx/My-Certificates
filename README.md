@@ -1,3 +1,5 @@
+# 📜 Certificates & Achievements — ณณริฐทร์ อินทอง (Nanarit Inthong) | CVExxx
+
 <img width="300" alt="ณณริฐทร์ อินทอง" src="https://github.com/user-attachments/assets/60dcdd4b-5294-42f6-afdc-47beb700da04" />
 
 <img width="300" alt="ณณริฐทร์ อินทอง" src="https://github.com/user-attachments/assets/7d0774bc-2ee6-4a21-bf37-c50db8e8f782" />
