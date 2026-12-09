@@ -26,3 +26,7 @@
 
 <img width="300" alt="Nanarit Inthong" src="https://github.com/user-attachments/assets/2f0c6364-b9f7-4221-964b-a56ba2f523b6" />
 
+<img width="300" alt="Nanarit Inthong" src="https://github.com/user-attachments/assets/ef4c27c4-d133-4a68-b62b-47b836bb1252" />
+
+<img width="300" alt="ณณริฐทร์ อินทอง" src="https://github.com/user-attachments/assets/58876625-5141-4b3e-8d9f-b024168fdd7a" />
+
