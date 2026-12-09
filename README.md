@@ -4,6 +4,7 @@
 
 <img width="300" alt="Nanarit Inthong" src="https://github.com/user-attachments/assets/aa610912-a9e6-43a1-ad8d-5215bb69595e" />
 
+[Nanarit Inthong.pdf](https://github.com/user-attachments/files/36082452/Nanarit.Inthong.pdf)
 
 
 
