@@ -4,8 +4,12 @@
 
 <img width="300" alt="Nanarit Inthong" src="https://github.com/user-attachments/assets/aa610912-a9e6-43a1-ad8d-5215bb69595e" />
 
-[Nanarit Inthong.pdf](https://github.com/user-attachments/files/36082452/Nanarit.Inthong.pdf)
+<img width="300" alt="Nanarit Inthong" src="https://github.com/user-attachments/assets/4c9910f3-3192-4c56-ae8b-50263be019cd" />
 
+<img width="300" alt="ณณริฐทร์ อินทอง" src="https://github.com/user-attachments/assets/705af396-69ac-4752-957d-d85aa1c53b9b" />
 
+<img width="300" alt="ณณริฐทร์ อินทอง" src="https://github.com/user-attachments/assets/d84443f5-448c-4914-b82b-7ed611761452" />
+
+<img width="300" alt="nanarit inthong" src="https://github.com/user-attachments/assets/0c2a902c-4516-41cc-bd3d-e7c943dad829" />
 
 
