@@ -17,3 +17,8 @@
 <img width="300" alt="CVExxx" src="https://github.com/user-attachments/assets/7077adc8-8f73-49b2-9393-ddf9a698660b" />
 
 <img width="300" alt="CVExxx" src="https://github.com/user-attachments/assets/058b7381-3d21-45dd-b20e-56ba403e5077" />
+
+<img width="300" alt="ณณริฐทร์ อินทอง" src="https://github.com/user-attachments/assets/cca4b8f3-953c-4e86-8a79-032ab85dde2e" />
+
+
+
