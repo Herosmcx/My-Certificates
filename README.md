@@ -30,3 +30,7 @@
 
 <img width="200" alt="ณณริฐทร์ อินทอง" src="https://github.com/user-attachments/assets/58876625-5141-4b3e-8d9f-b024168fdd7a" />
 
+<img width="300" alt="ณณริฐทร์ อินทอง" src="https://github.com/user-attachments/assets/36146067-dc24-4745-89b0-3d77e385f702" />
+
+<img width="300" alt="Nanarit Inthong" src="https://github.com/user-attachments/assets/7fb001e7-f12a-4b02-acff-66a6c25ed555" />
+
